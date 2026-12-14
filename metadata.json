@@ -1,0 +1,6 @@
+{
+  "name": "CipherGuardian Chat",
+  "description": "Secure E2EE Real-time Chat with Voice Messages & AI Guardian",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
